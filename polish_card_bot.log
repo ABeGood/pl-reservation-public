@@ -1,0 +1,300 @@
+2025-08-28 22:01:51,498 - logging_config - INFO - Logging configured - Level: DEBUG, File: polish_card_bot.log
+2025-08-28 22:02:05,696 - __main__ - INFO - 📥 Inserting new registrants from registrants-2.json...
+2025-08-28 22:02:05,696 - __main__ - INFO - 📄 Loaded 3 registrants from JSON
+2025-08-28 22:02:06,027 - database - INFO - ✅ Database connection established
+2025-08-28 22:02:06,116 - database - INFO - ✅ Registrants and Reservations tables ready
+2025-08-28 22:02:06,247 - __main__ - INFO -    📊 Found 0 existing registrants (skipped)
+2025-08-28 22:02:06,247 - __main__ - INFO -    ➕ 3 new registrants to add
+2025-08-28 22:02:06,286 - database - INFO - ✅ 1/3: Stepan Futa (ID: 19)
+2025-08-28 22:02:06,320 - database - INFO - ✅ 2/3: Oleksandr Kozar (ID: 20)
+2025-08-28 22:02:06,358 - database - ERROR - ❌ 3/3: Ivan Kozar - Email already exists: or.pov88@gmail.com
+2025-08-28 22:02:06,389 - database - INFO - 📊 Batch insert summary: ✅ 2 successful, ❌ 1 failed
+2025-08-28 22:02:06,389 - __main__ - INFO -    ✅ Successfully inserted 2 new registrants
+2025-08-28 22:02:06,389 - __main__ - INFO -    🆔 New registrant IDs: [19, 20]
+2025-08-28 22:02:06,389 - database - INFO - Database connection closed
+2025-08-28 22:02:06,389 - __main__ - INFO - 📊 Summary:
+2025-08-28 22:02:06,389 - __main__ - INFO -    📄 Total in JSON: 3
+2025-08-28 22:02:06,389 - __main__ - INFO -    🔄 Already existing: 0
+2025-08-28 22:02:06,389 - __main__ - INFO -    ➕ Newly added: 2
+2025-08-28 22:02:06,389 - __main__ - INFO - ℹ️  Created registrant IDs: [19, 20]
+2025-08-28 22:25:05,928 - logging_config - INFO - Logging configured - Level: DEBUG, File: polish_card_bot.log
+2025-08-28 22:25:28,590 - __main__ - INFO - 📥 Inserting new registrants from registrants-2.json...
+2025-08-28 22:25:28,590 - __main__ - INFO - 📄 Loaded 3 registrants from JSON
+2025-08-28 22:25:28,907 - database - INFO - ✅ Database connection established
+2025-08-28 22:25:29,016 - database - INFO - ✅ Registrants and Reservations tables ready
+2025-08-28 22:25:29,145 - __main__ - INFO -    📊 Found 0 existing registrants (skipped)
+2025-08-28 22:25:29,161 - __main__ - INFO -    ➕ 3 new registrants to add
+2025-08-28 22:25:29,197 - database - INFO - ✅ 1/3: Stepan Futa (ID: 22)
+2025-08-28 22:25:29,236 - database - INFO - ✅ 2/3: Oleksandr Kozar (ID: 23)
+2025-08-28 22:25:29,270 - database - ERROR - ❌ 3/3: Ivan Kozar - Email already exists: or.pov88@gmail.com
+2025-08-28 22:25:29,303 - database - INFO - 📊 Batch insert summary: ✅ 2 successful, ❌ 1 failed
+2025-08-28 22:25:29,303 - __main__ - INFO -    ✅ Successfully inserted 2 new registrants
+2025-08-28 22:25:29,303 - __main__ - INFO -    🆔 New registrant IDs: [22, 23]
+2025-08-28 22:25:29,303 - database - INFO - Database connection closed
+2025-08-28 22:25:29,303 - __main__ - INFO - 📊 Summary:
+2025-08-28 22:25:29,303 - __main__ - INFO -    📄 Total in JSON: 3
+2025-08-28 22:25:29,303 - __main__ - INFO -    🔄 Already existing: 0
+2025-08-28 22:25:29,303 - __main__ - INFO -    ➕ Newly added: 2
+2025-08-28 22:25:29,303 - __main__ - INFO - ℹ️  Created registrant IDs: [22, 23]
+2025-08-28 22:37:12,152 - __main__ - ERROR - ❌ Invalid choice. Please select 0-2.
+2025-09-02 19:23:48,667 - logging_config - INFO - Logging configured - Level: INFO, File: polish_card_bot.log
+2025-09-02 19:23:48,668 - __main__ - INFO - 🚀 Starting Polish Card Reservation Bot System
+2025-09-02 19:23:48,668 - __main__ - INFO - 📱 Initializing Telegram bot...
+2025-09-02 19:23:49,127 - database - INFO - ✅ Database connection established
+2025-09-02 19:23:49,213 - database - INFO - ✅ Registrants and Reservations tables ready
+2025-09-02 19:23:49,214 - tg_bot - INFO - TelegramBot initialized with 1 admin users
+2025-09-02 19:23:49,214 - tg_bot - INFO - Admin group configured: -4624505308
+2025-09-02 19:23:49,215 - __main__ - INFO - 🔍 Initializing monitor controller...
+2025-09-02 19:23:49,215 - __main__ - INFO - 📡 Event queue initialized - stats: {'events_sent': 0, 'events_received': 0, 'queue_size': 0, 'last_event_time': None}
+2025-09-02 19:23:49,219 - tg_bot - INFO - Starting Polish Card reservation bot...
+2025-09-02 19:23:49,219 - __main__ - INFO - ✅ Telegram bot started
+2025-09-02 19:23:49,220 - __main__ - INFO - 🎯 System ready! Use Telegram commands to control the monitor.
+2025-09-02 19:23:49,220 - __main__ - INFO - 📋 Available commands: /start, /status, /pending, /stats
+2025-09-02 19:23:49,221 - __main__ - INFO - 🔧 Admin commands: /start_monitor, /stop_monitor, /restart_monitor, /refresh_db
+2025-09-02 19:23:49,221 - __main__ - INFO - Press Ctrl+C to stop the system
+2025-09-02 19:23:49,230 - tg_bot - INFO - Event processor started
+2025-09-02 19:25:22,717 - realtime_availability_monitor - INFO - 🚀 Starting smart real-time availability monitoring with AUTO-REGISTRATION...
+2025-09-02 19:25:22,718 - monitor_controller - INFO - Monitor started for room A1
+2025-09-02 19:25:22,718 - realtime_availability_monitor - INFO - Monitoring endpoint: https://olsztyn.uw.gov.pl/wizytakartapolaka/godziny_pokoj_A1.php
+2025-09-02 19:25:22,727 - tg_bot - INFO - 🚀 Monitor started for room A1 (interval: 5.0s)
+2025-09-02 19:25:22,727 - realtime_availability_monitor - INFO - 📊 Database integration: ✅ Enabled
+2025-09-02 19:25:22,727 - realtime_availability_monitor - INFO - 🎯 Smart scheduling: Only monitors months with pending registrants
+2025-09-02 19:25:22,727 - realtime_availability_monitor - INFO - ⏸️  Auto-pause: Stops server calls when no pending registrants
+2025-09-02 19:25:22,728 - realtime_availability_monitor - INFO - 🤖 Auto-registration: ✅ Enabled - will attempt to register users automatically
+2025-09-02 19:25:22,728 - realtime_availability_monitor - INFO - 🔍 CAPTCHA solving: ✅ Enabled via apitruecaptcha.org
+2025-09-02 19:25:22,728 - realtime_availability_monitor - INFO - Press Ctrl+C to stop
+
+2025-09-02 19:25:23,236 - database - INFO - ✅ Database connection established
+2025-09-02 19:25:23,326 - database - INFO - ✅ Registrants and Reservations tables ready
+2025-09-02 19:25:23,381 - database - INFO - Database connection closed
+2025-09-02 19:25:23,381 - realtime_availability_monitor - INFO - 📊 Target months updated: [10, 11] (was: [])
+2025-09-02 19:25:23,381 - realtime_availability_monitor - INFO - 👥 Found 5 pending registrants for months: [10, 11]
+2025-09-02 19:25:23,382 - realtime_availability_monitor - INFO -   - Stefaniia Korablova (month 10)
+2025-09-02 19:25:23,382 - realtime_availability_monitor - INFO -   - Arsen Mazur (month 10)
+2025-09-02 19:25:23,382 - realtime_availability_monitor - INFO -   - Stepan Futa (month 11)
+2025-09-02 19:25:23,382 - realtime_availability_monitor - INFO -   - Oleksandr Kozar (month 10)
+2025-09-02 19:25:23,383 - realtime_availability_monitor - INFO -   - Ivan Kozar (month 10)
+2025-09-02 19:25:25,149 - realtime_availability_monitor - INFO - 📊 Periodic status update:
+2025-09-02 19:25:25,150 - realtime_availability_monitor - INFO - 🔍 Extracting datepicker configuration from https://olsztyn.uw.gov.pl/wizytakartapolaka/pokoj_A1.php...
+2025-09-02 19:25:25,303 - realtime_availability_monitor - INFO - 📅 Found 128 disabled days
+2025-09-02 19:25:25,303 - realtime_availability_monitor - INFO - 📅 Date range: 2025-09-08 to 2025-11-27
+2025-09-02 19:25:25,304 - realtime_availability_monitor - INFO - 🚫 Disabled days: 128 dates
+2025-09-02 19:25:25,304 - realtime_availability_monitor - INFO - ℹ️  Checking dates from 2025-09-08 to 2025-11-27
+2025-09-02 19:25:25,304 - realtime_availability_monitor - INFO - 🎯 Filtering for target months: [10, 11]
+2025-09-02 19:25:25,305 - realtime_availability_monitor - INFO - ℹ️  Days to check: 2025-10-01, 2025-10-02, 2025-10-06, 2025-10-07, 2025-10-08, 2025-10-09, 2025-10-13, 2025-10-14, 2025-10-15, 2025-10-16...
+2025-09-02 19:25:25,305 - realtime_availability_monitor - INFO - ✅ Found 32 potentially available dates in target months
+2025-09-02 19:25:25,305 - realtime_availability_monitor - INFO - [19:25:25] Status: 0 dates with slots, 0 total slots, 5 pending registrants | Cycle: 2.42s
+2025-09-02 19:25:25,306 - realtime_availability_monitor - INFO - 🎯 Target months: [10, 11] | Server checks: 32 | ✅ Registered: 0
+2025-09-02 19:25:25,306 - realtime_availability_monitor - INFO -   ❌ No slots currently available in target months
+2025-09-02 19:26:25,870 - realtime_availability_monitor - INFO - 📊 Periodic status update:
+2025-09-02 19:26:25,870 - realtime_availability_monitor - INFO - 🔍 Extracting datepicker configuration from https://olsztyn.uw.gov.pl/wizytakartapolaka/pokoj_A1.php...
+2025-09-02 19:26:26,033 - realtime_availability_monitor - INFO - 📅 Found 128 disabled days
+2025-09-02 19:26:26,033 - realtime_availability_monitor - INFO - 📅 Date range: 2025-09-08 to 2025-11-27
+2025-09-02 19:26:26,033 - realtime_availability_monitor - INFO - 🚫 Disabled days: 128 dates
+2025-09-02 19:26:26,035 - realtime_availability_monitor - INFO - ℹ️  Checking dates from 2025-09-08 to 2025-11-27
+2025-09-02 19:26:26,035 - realtime_availability_monitor - INFO - 🎯 Filtering for target months: [10, 11]
+2025-09-02 19:26:26,036 - realtime_availability_monitor - INFO - ℹ️  Days to check: 2025-10-01, 2025-10-02, 2025-10-06, 2025-10-07, 2025-10-08, 2025-10-09, 2025-10-13, 2025-10-14, 2025-10-15, 2025-10-16...
+2025-09-02 19:26:26,036 - realtime_availability_monitor - INFO - ✅ Found 32 potentially available dates in target months
+2025-09-02 19:26:26,036 - realtime_availability_monitor - INFO - [19:26:26] Status: 0 dates with slots, 0 total slots, 5 pending registrants | Cycle: 1.72s
+2025-09-02 19:26:26,037 - realtime_availability_monitor - INFO - 🎯 Target months: [10, 11] | Server checks: 320 | ✅ Registered: 0
+2025-09-02 19:26:26,037 - realtime_availability_monitor - INFO -   ❌ No slots currently available in target months
+2025-09-02 19:26:50,919 - realtime_availability_monitor - INFO - ❌❌❌ Monitoring loop exit.
+2025-09-02 19:26:50,920 - realtime_availability_monitor - INFO - 📁 Results saved to: realtime_monitoring_20250902_192650.json
+2025-09-02 19:26:50,921 - realtime_availability_monitor - INFO - 🧹 start_monitoring cleanup completed
+2025-09-02 19:26:50,921 - monitor_controller - INFO - 📤 start_monitoring() returned
+2025-09-02 19:26:55,921 - monitor_controller - WARNING - Monitor thread did not stop cleanly
+2025-09-02 19:26:55,921 - monitor_controller - INFO - Monitor stopped
+2025-09-02 19:26:55,923 - tg_bot - INFO - ⏹️ Monitor stopped successfully.
+2025-09-02 19:26:55,923 - monitor_controller - INFO - ✅ _run_monitor_loop completed
+2025-11-27 17:35:28,261 - logging_config - INFO - Logging configured - Level: INFO, File: polish_card_bot.log
+2025-11-27 17:35:28,267 - __main__ - INFO - 🚀 Starting Polish Card Reservation Bot System
+2025-11-27 17:35:28,267 - __main__ - INFO - 📱 Initializing Telegram bot...
+2025-11-27 17:35:28,729 - database - INFO - ✅ Database connection established
+2025-11-27 17:35:28,814 - database - INFO - ✅ Registrants and Reservations tables ready
+2025-11-27 17:35:28,815 - tg_bot - INFO - TelegramBot initialized with 1 admin users
+2025-11-27 17:35:28,815 - tg_bot - INFO - Admin group configured: -4624505308
+2025-11-27 17:35:28,815 - __main__ - INFO - 🔍 Initializing monitor controller...
+2025-11-27 17:35:28,817 - __main__ - INFO - 📡 Event queue initialized - stats: {'events_sent': 0, 'events_received': 0, 'queue_size': 0, 'last_event_time': None}
+2025-11-27 17:35:28,819 - tg_bot - INFO - Starting Polish Card reservation bot...
+2025-11-27 17:35:28,819 - __main__ - INFO - ✅ Telegram bot started
+2025-11-27 17:35:28,821 - __main__ - INFO - 🎯 System ready! Use Telegram commands to control the monitor.
+2025-11-27 17:35:28,821 - __main__ - INFO - 📋 Available commands: /start, /status, /pending, /stats
+2025-11-27 17:35:28,822 - __main__ - INFO - 🔧 Admin commands: /start_monitor, /stop_monitor, /restart_monitor, /refresh_db
+2025-11-27 17:35:28,824 - tg_bot - INFO - Event processor started
+2025-11-27 17:35:28,824 - __main__ - INFO - Press Ctrl+C to stop the system
+2025-12-01 01:15:18,551 - logging_config - INFO - Logging configured - Level: DEBUG, File: polish_card_bot.log
+2025-12-01 01:15:31,233 - __main__ - INFO - 📥 Inserting new registrants from registrants-new.json...
+2025-12-01 01:15:31,242 - __main__ - INFO - 📄 Loaded 8 registrants from JSON
+2025-12-01 01:15:31,687 - database - INFO - ✅ Database connection established
+2025-12-01 01:15:31,786 - database - INFO - ✅ Registrants and Reservations tables ready
+2025-12-01 01:15:31,894 - __main__ - INFO -    🔄 Skipping existing registrant: chyrskyimykola@gmail.com (Mykola Hordasevych)
+2025-12-01 01:15:31,921 - __main__ - INFO -    🔄 Skipping existing registrant: sobolvadym1979@gmail.com (Volodymyr Beno)
+2025-12-01 01:15:32,033 - __main__ - INFO -    📊 Found 2 existing registrants (skipped)
+2025-12-01 01:15:32,034 - __main__ - INFO -    ➕ 6 new registrants to add
+2025-12-01 01:15:32,063 - database - INFO - ✅ 1/6: Marta Hryhorieva (ID: 29)
+2025-12-01 01:15:32,091 - database - INFO - ✅ 2/6: Oleksandr Inzhuvatov (ID: 30)
+2025-12-01 01:15:32,119 - database - INFO - ✅ 3/6: Mykhailo Driapak (ID: 31)
+2025-12-01 01:15:32,147 - database - INFO - ✅ 4/6: Roman Malysh (ID: 32)
+2025-12-01 01:15:32,176 - database - INFO - ✅ 5/6: Mykola Beno (ID: 33)
+2025-12-01 01:15:32,205 - database - INFO - ✅ 6/6: Yurii Rohal (ID: 34)
+2025-12-01 01:15:32,236 - database - INFO - 📊 Batch insert summary: ✅ 6 successful, ❌ 0 failed
+2025-12-01 01:15:32,236 - __main__ - INFO -    ✅ Successfully inserted 6 new registrants
+2025-12-01 01:15:32,237 - __main__ - INFO -    🆔 New registrant IDs: [29, 30, 31, 32, 33, 34]
+2025-12-01 01:15:32,237 - database - INFO - Database connection closed
+2025-12-01 01:15:32,237 - __main__ - INFO - 📊 Summary:
+2025-12-01 01:15:32,237 - __main__ - INFO -    📄 Total in JSON: 8
+2025-12-01 01:15:32,238 - __main__ - INFO -    🔄 Already existing: 2
+2025-12-01 01:15:32,238 - __main__ - INFO -    ➕ Newly added: 6
+2025-12-01 01:15:32,238 - __main__ - INFO - ℹ️  Created registrant IDs: [29, 30, 31, 32, 33, 34]
+2025-12-01 01:19:00,874 - logging_config - INFO - Logging configured - Level: DEBUG, File: polish_card_bot.log
+2025-12-01 01:19:04,116 - __main__ - INFO - 📥 Inserting new registrants from registrants-new.json...
+2025-12-01 01:19:04,117 - __main__ - INFO - 📄 Loaded 8 registrants from JSON
+2025-12-01 01:19:04,491 - database - INFO - ✅ Database connection established
+2025-12-01 01:19:04,574 - database - INFO - ✅ Registrants and Reservations tables ready
+2025-12-01 01:19:04,688 - __main__ - INFO -    🔄 Skipping existing registrant: chyrskyimykola@gmail.com (Mykola Hordasevych)
+2025-12-01 01:19:04,715 - __main__ - INFO -    🔄 Skipping existing registrant: sobolvadym1979@gmail.com (Volodymyr Beno)
+2025-12-01 01:19:04,823 - __main__ - INFO -    📊 Found 2 existing registrants (skipped)
+2025-12-01 01:19:04,823 - __main__ - INFO -    ➕ 6 new registrants to add
+2025-12-01 01:19:04,851 - database - INFO - ✅ 1/6: Marta Hryhorieva (ID: 35)
+2025-12-01 01:19:04,880 - database - INFO - ✅ 2/6: Oleksandr Inzhuvatov (ID: 36)
+2025-12-01 01:19:04,908 - database - INFO - ✅ 3/6: Mykhailo Driapak (ID: 37)
+2025-12-01 01:19:04,934 - database - INFO - ✅ 4/6: Roman Malysh (ID: 38)
+2025-12-01 01:19:04,965 - database - INFO - ✅ 5/6: Mykola Beno (ID: 39)
+2025-12-01 01:19:04,992 - database - INFO - ✅ 6/6: Yurii Rohal (ID: 40)
+2025-12-01 01:19:05,023 - database - INFO - 📊 Batch insert summary: ✅ 6 successful, ❌ 0 failed
+2025-12-01 01:19:05,023 - __main__ - INFO -    ✅ Successfully inserted 6 new registrants
+2025-12-01 01:19:05,023 - __main__ - INFO -    🆔 New registrant IDs: [35, 36, 37, 38, 39, 40]
+2025-12-01 01:19:05,024 - database - INFO - Database connection closed
+2025-12-01 01:19:05,024 - __main__ - INFO - 📊 Summary:
+2025-12-01 01:19:05,024 - __main__ - INFO -    📄 Total in JSON: 8
+2025-12-01 01:19:05,025 - __main__ - INFO -    🔄 Already existing: 2
+2025-12-01 01:19:05,025 - __main__ - INFO -    ➕ Newly added: 6
+2025-12-01 01:19:05,025 - __main__ - INFO - ℹ️  Created registrant IDs: [35, 36, 37, 38, 39, 40]
+2025-12-01 01:20:15,225 - __main__ - ERROR - ❌ Invalid choice. Please select 0-2.
+2025-12-01 01:20:18,272 - __main__ - INFO - 📥 Inserting new registrants from registrants-new.json...
+2025-12-01 01:20:18,273 - __main__ - INFO - 📄 Loaded 8 registrants from JSON
+2025-12-01 01:20:18,649 - database - INFO - ✅ Database connection established
+2025-12-01 01:20:18,734 - database - INFO - ✅ Registrants and Reservations tables ready
+2025-12-01 01:20:18,846 - __main__ - INFO -    🔄 Skipping existing registrant: chyrskyimykola@gmail.com (Mykola Hordasevych)
+2025-12-01 01:20:18,875 - __main__ - INFO -    🔄 Skipping existing registrant: sobolvadym1979@gmail.com (Volodymyr Beno)
+2025-12-01 01:20:18,987 - __main__ - INFO -    📊 Found 2 existing registrants (skipped)
+2025-12-01 01:20:18,987 - __main__ - INFO -    ➕ 6 new registrants to add
+2025-12-01 01:20:19,014 - database - INFO - ✅ 1/6: Marta Hryhorieva (ID: 41)
+2025-12-01 01:20:19,043 - database - INFO - ✅ 2/6: Oleksandr Inzhuvatov (ID: 42)
+2025-12-01 01:20:19,072 - database - INFO - ✅ 3/6: Mykhailo Driapak (ID: 43)
+2025-12-01 01:20:19,101 - database - INFO - ✅ 4/6: Roman Malysh (ID: 44)
+2025-12-01 01:20:19,129 - database - INFO - ✅ 5/6: Mykola Beno (ID: 45)
+2025-12-01 01:20:19,158 - database - INFO - ✅ 6/6: Yurii Rohal (ID: 46)
+2025-12-01 01:20:19,188 - database - INFO - 📊 Batch insert summary: ✅ 6 successful, ❌ 0 failed
+2025-12-01 01:20:19,188 - __main__ - INFO -    ✅ Successfully inserted 6 new registrants
+2025-12-01 01:20:19,188 - __main__ - INFO -    🆔 New registrant IDs: [41, 42, 43, 44, 45, 46]
+2025-12-01 01:20:19,189 - database - INFO - Database connection closed
+2025-12-01 01:20:19,189 - __main__ - INFO - 📊 Summary:
+2025-12-01 01:20:19,189 - __main__ - INFO -    📄 Total in JSON: 8
+2025-12-01 01:20:19,190 - __main__ - INFO -    🔄 Already existing: 2
+2025-12-01 01:20:19,190 - __main__ - INFO -    ➕ Newly added: 6
+2025-12-01 01:20:19,190 - __main__ - INFO - ℹ️  Created registrant IDs: [41, 42, 43, 44, 45, 46]
+2025-12-01 01:22:39,479 - __main__ - ERROR - ❌ Invalid choice. Please select 0-2.
+2025-12-01 01:22:42,383 - __main__ - INFO - 📥 Inserting new registrants from registrants-new.json...
+2025-12-01 01:22:42,384 - __main__ - INFO - 📄 Loaded 8 registrants from JSON
+2025-12-01 01:22:42,663 - database - INFO - ✅ Database connection established
+2025-12-01 01:22:42,749 - database - INFO - ✅ Registrants and Reservations tables ready
+2025-12-01 01:22:42,992 - __main__ - INFO -    📊 Found 0 existing registrants (skipped)
+2025-12-01 01:22:42,992 - __main__ - INFO -    ➕ 8 new registrants to add
+2025-12-01 01:22:43,020 - database - INFO - ✅ 1/8: Marta Hryhorieva (ID: 47)
+2025-12-01 01:22:43,046 - database - INFO - ✅ 2/8: Oleksandr Inzhuvatov (ID: 48)
+2025-12-01 01:22:43,074 - database - INFO - ✅ 3/8: Mykola Hordasevych (ID: 49)
+2025-12-01 01:22:43,100 - database - INFO - ✅ 4/8: Volodymyr Beno (ID: 50)
+2025-12-01 01:22:43,127 - database - INFO - ✅ 5/8: Mykhailo Driapak (ID: 51)
+2025-12-01 01:22:43,154 - database - INFO - ✅ 6/8: Roman Malysh (ID: 52)
+2025-12-01 01:22:43,182 - database - INFO - ✅ 7/8: Mykola Beno (ID: 53)
+2025-12-01 01:22:43,209 - database - INFO - ✅ 8/8: Yurii Rohal (ID: 54)
+2025-12-01 01:22:43,239 - database - INFO - 📊 Batch insert summary: ✅ 8 successful, ❌ 0 failed
+2025-12-01 01:22:43,240 - __main__ - INFO -    ✅ Successfully inserted 8 new registrants
+2025-12-01 01:22:43,240 - __main__ - INFO -    🆔 New registrant IDs: [47, 48, 49, 50, 51, 52, 53, 54]
+2025-12-01 01:22:43,240 - database - INFO - Database connection closed
+2025-12-01 01:22:43,240 - __main__ - INFO - 📊 Summary:
+2025-12-01 01:22:43,241 - __main__ - INFO -    📄 Total in JSON: 8
+2025-12-01 01:22:43,241 - __main__ - INFO -    🔄 Already existing: 0
+2025-12-01 01:22:43,241 - __main__ - INFO -    ➕ Newly added: 8
+2025-12-01 01:22:43,241 - __main__ - INFO - ℹ️  Created registrant IDs: [47, 48, 49, 50, 51, 52, 53, 54]
+2025-12-02 22:17:03,795 - logging_config - INFO - Logging configured - Level: DEBUG, File: polish_card_bot.log
+2025-12-02 22:17:20,007 - __main__ - INFO - 📥 Inserting new registrants from registrants-new.json...
+2025-12-02 22:17:20,024 - __main__ - INFO - 📄 Loaded 9 registrants from JSON
+2025-12-02 22:17:20,477 - database - INFO - ✅ Database connection established
+2025-12-02 22:17:20,573 - database - INFO - ✅ Registrants and Reservations tables ready
+2025-12-02 22:17:20,625 - __main__ - INFO -    🔄 Skipping existing registrant: martahryhorieva@gmail.com (Marta Hryhorieva)
+2025-12-02 22:17:20,657 - __main__ - INFO -    🔄 Skipping existing registrant: oleksandrinzhuvatov@gmail.com (Oleksandr Inzhuvatov)
+2025-12-02 22:17:20,680 - __main__ - INFO -    🔄 Skipping existing registrant: chyrskyimykola@gmail.com (Mykola Hordasevych)
+2025-12-02 22:17:20,711 - __main__ - INFO -    🔄 Skipping existing registrant: sobolvadym1979@gmail.com (Volodymyr Beno)
+2025-12-02 22:17:20,734 - __main__ - INFO -    🔄 Skipping existing registrant: mykhailodriapak@gmail.com (Mykhailo Driapak)
+2025-12-02 22:17:20,762 - __main__ - INFO -    🔄 Skipping existing registrant: tsuguluk@gmail.com (Roman Malysh)
+2025-12-02 22:17:20,792 - __main__ - INFO -    🔄 Skipping existing registrant: kondrashovasofiia@gmail.com (Mykola Beno)
+2025-12-02 22:17:20,814 - __main__ - INFO -    🔄 Skipping existing registrant: y38304911@gmail.com (Yurii Rohal)
+2025-12-02 22:17:20,845 - __main__ - INFO -    📊 Found 8 existing registrants (skipped)
+2025-12-02 22:17:20,845 - __main__ - INFO -    ➕ 1 new registrants to add
+2025-12-02 22:17:20,887 - database - INFO - ✅ 1/1: Andrii Tsaruk (ID: 55)
+2025-12-02 22:17:20,913 - database - INFO - 📊 Batch insert summary: ✅ 1 successful, ❌ 0 failed
+2025-12-02 22:17:20,913 - __main__ - INFO -    ✅ Successfully inserted 1 new registrants
+2025-12-02 22:17:20,913 - __main__ - INFO -    🆔 New registrant IDs: [55]
+2025-12-02 22:17:20,925 - database - INFO - Database connection closed
+2025-12-02 22:17:20,925 - __main__ - INFO - 📊 Summary:
+2025-12-02 22:17:20,925 - __main__ - INFO -    📄 Total in JSON: 9
+2025-12-02 22:17:20,925 - __main__ - INFO -    🔄 Already existing: 8
+2025-12-02 22:17:20,927 - __main__ - INFO -    ➕ Newly added: 1
+2025-12-02 22:17:20,927 - __main__ - INFO - ℹ️  Created registrant IDs: [55]
+2025-12-11 23:23:27,840 - logging_config - INFO - Logging configured - Level: DEBUG, File: polish_card_bot.log
+2025-12-11 23:23:34,770 - __main__ - INFO - 📥 Inserting new registrants from registrants-new.json...
+2025-12-11 23:23:34,785 - __main__ - INFO - 📄 Loaded 11 registrants from JSON
+2025-12-11 23:23:36,109 - database - INFO - ✅ Database connection established
+2025-12-11 23:23:37,430 - database - INFO - ✅ Registrants and Reservations tables ready
+2025-12-11 23:23:37,632 - __main__ - INFO -    🔄 Skipping existing registrant: martahryhorieva@gmail.com (Marta Hryhorieva)
+2025-12-11 23:23:37,735 - __main__ - INFO -    🔄 Skipping existing registrant: oleksandrinzhuvatov@gmail.com (Oleksandr Inzhuvatov)
+2025-12-11 23:23:37,831 - __main__ - INFO -    🔄 Skipping existing registrant: chyrskyimykola@gmail.com (Mykola Hordasevych)
+2025-12-11 23:23:37,940 - __main__ - INFO -    🔄 Skipping existing registrant: sobolvadym1979@gmail.com (Volodymyr Beno)
+2025-12-11 23:23:38,048 - __main__ - INFO -    🔄 Skipping existing registrant: mykhailodriapak@gmail.com (Mykhailo Driapak)
+2025-12-11 23:23:38,149 - __main__ - INFO -    🔄 Skipping existing registrant: tsuguluk@gmail.com (Roman Malysh)
+2025-12-11 23:23:38,234 - __main__ - INFO -    🔄 Skipping existing registrant: kondrashovasofiia@gmail.com (Mykola Beno)
+2025-12-11 23:23:38,337 - __main__ - INFO -    🔄 Skipping existing registrant: y38304911@gmail.com (Yurii Rohal)
+2025-12-11 23:23:38,451 - __main__ - INFO -    🔄 Skipping existing registrant: olhatuharova@gmail.com (Andrii Tsaruk)
+2025-12-11 23:23:38,649 - __main__ - INFO -    📊 Found 9 existing registrants (skipped)
+2025-12-11 23:23:38,649 - __main__ - INFO -    ➕ 2 new registrants to add
+2025-12-11 23:23:38,762 - database - INFO - ✅ 1/2: Oleksandra Smykovska (ID: 56)
+2025-12-11 23:23:38,868 - database - INFO - ✅ 2/2: Mariana Popivchak (ID: 57)
+2025-12-11 23:23:38,966 - database - INFO - 📊 Batch insert summary: ✅ 2 successful, ❌ 0 failed
+2025-12-11 23:23:38,966 - __main__ - INFO -    ✅ Successfully inserted 2 new registrants
+2025-12-11 23:23:38,966 - __main__ - INFO -    🆔 New registrant IDs: [56, 57]
+2025-12-11 23:23:38,966 - database - INFO - Database connection closed
+2025-12-11 23:23:38,966 - __main__ - INFO - 📊 Summary:
+2025-12-11 23:23:38,966 - __main__ - INFO -    📄 Total in JSON: 11
+2025-12-11 23:23:38,966 - __main__ - INFO -    🔄 Already existing: 9
+2025-12-11 23:23:38,966 - __main__ - INFO -    ➕ Newly added: 2
+2025-12-11 23:23:38,966 - __main__ - INFO - ℹ️  Created registrant IDs: [56, 57]
+2025-12-16 23:44:58,872 - logging_config - INFO - Logging configured - Level: DEBUG, File: polish_card_bot.log
+2025-12-16 23:45:04,637 - __main__ - INFO - 📥 Inserting new registrants from registrants-new.json...
+2025-12-16 23:45:04,653 - __main__ - INFO - 📄 Loaded 12 registrants from JSON
+2025-12-16 23:45:05,370 - database - INFO - ✅ Database connection established
+2025-12-16 23:45:05,470 - database - INFO - ✅ Registrants and Reservations tables ready
+2025-12-16 23:45:05,520 - __main__ - INFO -    🔄 Skipping existing registrant: martahryhorieva@gmail.com (Marta Hryhorieva)
+2025-12-16 23:45:05,543 - __main__ - INFO -    🔄 Skipping existing registrant: oleksandrinzhuvatov@gmail.com (Oleksandr Inzhuvatov)
+2025-12-16 23:45:05,577 - __main__ - INFO -    🔄 Skipping existing registrant: chyrskyimykola@gmail.com (Mykola Hordasevych)
+2025-12-16 23:45:05,610 - __main__ - INFO -    🔄 Skipping existing registrant: sobolvadym1979@gmail.com (Volodymyr Beno)
+2025-12-16 23:45:05,637 - __main__ - INFO -    🔄 Skipping existing registrant: mykhailodriapak@gmail.com (Mykhailo Driapak)
+2025-12-16 23:45:05,660 - __main__ - INFO -    🔄 Skipping existing registrant: tsuguluk@gmail.com (Roman Malysh)
+2025-12-16 23:45:05,689 - __main__ - INFO -    🔄 Skipping existing registrant: kondrashovasofiia@gmail.com (Mykola Beno)
+2025-12-16 23:45:05,714 - __main__ - INFO -    🔄 Skipping existing registrant: y38304911@gmail.com (Yurii Rohal)
+2025-12-16 23:45:05,741 - __main__ - INFO -    🔄 Skipping existing registrant: olhatuharova@gmail.com (Andrii Tsaruk)
+2025-12-16 23:45:05,771 - __main__ - INFO -    🔄 Skipping existing registrant: vova.smykovskyi@gmail.com (Oleksandra Smykovska)
+2025-12-16 23:45:05,793 - __main__ - INFO -    🔄 Skipping existing registrant: marvana3043@gmail.com (Mariana Popivchak)
+2025-12-16 23:45:05,823 - __main__ - INFO -    📊 Found 11 existing registrants (skipped)
+2025-12-16 23:45:05,824 - __main__ - INFO -    ➕ 1 new registrants to add
+2025-12-16 23:45:05,844 - database - INFO - ✅ 1/1: Liudmyla Kiiashko (ID: 58)
+2025-12-16 23:45:05,874 - database - INFO - 📊 Batch insert summary: ✅ 1 successful, ❌ 0 failed
+2025-12-16 23:45:05,883 - __main__ - INFO -    ✅ Successfully inserted 1 new registrants
+2025-12-16 23:45:05,883 - __main__ - INFO -    🆔 New registrant IDs: [58]
+2025-12-16 23:45:05,886 - database - INFO - Database connection closed
+2025-12-16 23:45:05,886 - __main__ - INFO - 📊 Summary:
+2025-12-16 23:45:05,886 - __main__ - INFO -    📄 Total in JSON: 12
+2025-12-16 23:45:05,886 - __main__ - INFO -    🔄 Already existing: 11
+2025-12-16 23:45:05,886 - __main__ - INFO -    ➕ Newly added: 1
+2025-12-16 23:45:05,886 - __main__ - INFO - ℹ️  Created registrant IDs: [58]

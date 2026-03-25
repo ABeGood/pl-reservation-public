@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Maria",
+    "surname": "Nowak",
+    "citizenship": "UKRAINE",
+    "email": "m.nowak2024@gmail.com",
+    "phone": "554332211",
+    "application_type": "ADULT",
+    "desired_month": 9
+  },
+  {
+    "name": "Viktor",
+    "surname": "Petrov",
+    "citizenship": "RUSSIA",
+    "email": "v.petrov88@gmail.com",
+    "phone": "667554433",
+    "application_type": "ADULT",
+    "desired_month": 7
+  },
+  {
+    "name": "Anna",
+    "surname": "Mikhailova",
+    "citizenship": "BELARUS",
+    "email": "a.mikhailova.a@gmail.com",
+    "phone": "778899001",
+    "application_type": "ADULT_WITH_CHILDREN",
+    "desired_month": 8
+  }
+]
